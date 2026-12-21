@@ -3,7 +3,7 @@
   English 🥪
   
 ```
-https://59uid.github.io/IPTV/Streams/Streams/English.m3u 
+https://59uid.github.io/IPTV/Television/Streams/English.m3u 
 ```
   
   
@@ -15,5 +15,5 @@ https://59uid.github.io/IPTV/Streams/Streams/English.m3u
   Global 🌎
 
 ```
-https://59uid.github.io/IPTV/Streams/Streams/Global.m3u
+https://59uid.github.io/IPTV/Television/Streams/Global.m3u
 ```
