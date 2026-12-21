@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IPTV Playlists</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #111; color: #eee; padding: 20px; max-width: 600px; margin: auto; }
+    .row { display: flex; justify-content: space-between; align-items: center; background: #1e1e1e; padding: 12px 16px; border-radius: 8px; margin-bottom: 10px; }
+    button { background: #2ea043; color: #fff; border: none; padding: 8px 14px; border-radius: 6px; font-weight: 600; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h2>IPTV Playlists</h2>
+  <div class="row">
+    <span>Global Streams</span>
+    <button onclick="navigator.clipboard.writeText('https://59uid.github.io/IPTV/Streams/Global%20Streams.m3u'); this.textContent='Copied!'">Copy</button>
+  </div>
+  <div class="row">
+    <span>United States</span>
+    <button onclick="navigator.clipboard.writeText('https://59uid.github.io/IPTV/Streams/Regions%20(English%20Only)/United%20States.m3u'); this.textContent='Copied!'">Copy</button>
+  </div>
+</body>
+</html>
