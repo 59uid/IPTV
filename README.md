@@ -1,5 +1,4 @@
-<details>
-<summary>🔥 IPTV STREAM LINKS 🔥</summary>
+🔥 IPTV STREAM LINKS 🔥
   
   English 🥪
   
